@@ -3,10 +3,18 @@
 # What is WSL
 
 # Installing WSL
-
+First of all we need to enable the _developer mode_ of Windows.
+## From CLI
 Follow the guide from microsoft: [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/es-es/windows/wsl/install-win10)
 
-Once WSL is installed and enabled, we can check the version using the comand: `wsl --list --verbose`
+Once WSL is installed and enabled, we can check the version using the comand: `wsl -l -v`
 
-# home set-up
+## Manually
+Windows > programs and features > enable features of windows -> tick  “Windows Subsystem for Linux”
+
+Then you can install any distribution from the windows store. I strongly recomend ubuntu 20.04
+
+## Upgrade WSL 2
+
+# home directory set-up
 
