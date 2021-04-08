@@ -16,5 +16,10 @@ Then you can install any distribution from the windows store. I strongly recomen
 
 ## Upgrade WSL 2
 
+Download from `microsoft store` `Ubuntu 20.04` and `Terminal`
+
+### Set default bash in Terminal:
+Open Terminal and open the configuration file. Copy the `guid` id from the Ubuntu and paste it into the "defaultProfile"
+
 # home directory set-up
 
