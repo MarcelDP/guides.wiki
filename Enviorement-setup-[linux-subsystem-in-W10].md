@@ -23,3 +23,4 @@ Open Terminal and open the configuration file. Copy the `guid` id from the Ubunt
 
 # home directory set-up
 
+# dos2unix tool
