@@ -1,6 +1,3 @@
-# Goal of this guide
-
-# What is WSL
 
 # Installing WSL
 First of all we need to enable the _developer mode_ of Windows.
