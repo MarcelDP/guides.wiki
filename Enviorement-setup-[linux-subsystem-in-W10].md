@@ -21,6 +21,11 @@ Download from `microsoft store` `Ubuntu 20.04` and `Terminal`
 ### Set default bash in Terminal:
 Open Terminal and open the configuration file. Copy the `guid` id from the Ubuntu and paste it into the "defaultProfile"
 
-# home directory set-up
+home directory set-up using the comand `ln -s <path>`
 
 # dos2unix tool
+
+This program will replace all instances of '\r' with '\n' in a given list of files. 
+Run it usign `dos2unix <file>`
+
+
