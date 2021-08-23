@@ -1,6 +1,7 @@
 
 # Installing WSL
 First of all we need to enable the _developer mode_ of Windows.
+Follow the guide from Huawei: [Enabling Developer Mode in Windows](https://consumer.huawei.com/en/support/content/en-us15594140/)
 ## From CLI
 Follow the guide from microsoft: [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/es-es/windows/wsl/install-win10)
 
