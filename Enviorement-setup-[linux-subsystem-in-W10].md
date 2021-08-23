@@ -25,5 +25,8 @@ home directory set-up using the comand `ln -s <path>`
 
 This program will replace all instances of '\r' with '\n' in a given list of files. 
 Run it usign `dos2unix <file>`
-
+```
+sudo apt-get update
+sudo apt-get install dos2unix
+```
 
