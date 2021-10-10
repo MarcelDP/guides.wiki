@@ -46,6 +46,14 @@ else
 fi
 unset color_prompt force_color_prompt
 ```
+## Opening file explorer using terminal
+Set the following configuration:
+```
+echo 'alias explorer="explorer.exe ."' >> ~/.bashrc
+source ~/.bashrc
+```
+And then you will be able to open the current directory using: `explorer .` or `explorer <path>`
+
 
 ## dos2unix tool
 This program will replace all instances of '\r' (created by windows) with '\n' (used by unix) given a list of files. 
