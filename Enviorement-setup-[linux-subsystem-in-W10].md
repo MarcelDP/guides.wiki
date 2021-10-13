@@ -52,6 +52,11 @@ Set the following configuration:
 echo 'alias explorer="explorer.exe ."' >> ~/.bashrc
 source ~/.bashrc
 ```
+Or edit the file `~/.bashrc` and add the following code:
+```
+unset color_prompt force_color_promptalias explorer="explorer.exe ."
+alias explorer="explorer.exe ."
+```
 And then you will be able to open the current directory using: `explorer .` or `explorer <path>`
 
 
